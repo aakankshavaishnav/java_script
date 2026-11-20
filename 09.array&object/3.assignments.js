@@ -111,3 +111,7 @@ for (let i = 0; i < attendance.length; i++) {
 }
 
 console.log(`Highest attendance: ${highestAttendanceStudent}`); 
+
+// ASSIGNMENTS
+let ary1=["red","yellow","green"]
+ary1.push()
