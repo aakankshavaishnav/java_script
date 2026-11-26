@@ -111,7 +111,25 @@
 // /
 // Create an array of 6 numbers and fill the entire array with the value 10.
 
-let ar1=[1,2,3,4,5,6]
-ar1.fill(10)
-console.log(ar1)    
+// let ar1=[1,2,3,4,5,6]
+// ar1.fill(10,3,5)
+// console.log(ar1)    
 
+
+
+let marks = [85, 90, 75, 92, 88];
+
+// Add a new student's marks
+marks.push(80);
+
+
+// Remove lowest marks (last student)
+marks.pop();
+
+// Sort (string-based in Unit 1)
+marks.sort();
+console.log(marks); // [75, 85, 88, 90, 92]
+
+// console.log(marks); 
+// console.log("Top 3:", marks.slice(0, 3));
+console.log(marks.slice(marks.length - 3)); // [88, 90, 92]
