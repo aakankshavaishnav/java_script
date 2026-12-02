@@ -453,3 +453,80 @@ for (let key in studentInfo) {
 
 //     }
 //     console.log(courseName.insturctor)
+const a={
+	name:"coco"
+}
+const b =Object.assign({},a)
+b.name="sham"
+console.log(a,b)
+
+
+// const b={...a}
+// b.name="sham"
+// console.log(a,b)
+
+
+
+const arr1=["coco","lilly","totoro"]
+const arr2= arr1.slice(0,3)
+arr2[2]="gayu"
+console.log(arr1,arr2)
+
+// // USING SPREAD OPERATOR
+const arr3 = [...arr1];
+arr3[0] = "ko";
+console.log(arr1);       // [10, 20, 30]
+
+
+// jason format
+
+// var person={
+// 	name:"can",
+// 	age:43,
+// 	city:"japan"
+// }
+// {
+//     "name": "Ravi",
+//     "age": 23,
+//     "city": "Jaipur"
+// }
+
+
+// let student ={
+// 	name:"sneha",
+// 	age:89
+// };
+// let jsonobj=JSON.stringify(student)
+// console.log(jsonobj)
+
+// let jsonData=`{"name":"snea","marks":78}`
+// let students=JSON.parse(jsonData)
+// console.log(jsonData,student)
+
+// const profile2=JSON.parse(JSON.stringify(profile1))
+
+let info={
+	username:"coco",
+	"first name":"coco",
+	"second name":"lilly",
+	address :{
+		city:"bilaspur",
+		state:"chhattisgarh"
+	},
+	authentication:{
+		date:68,
+		Note:78776
+		
+	}
+}
+info.address.city="raipur"
+console.log(info)
+console.log(info.address.city)
+delete info.address.state
+console.log(info)
+
+
+for (let key in info.address){
+	console.log(key,info.authentication)
+}	
+

@@ -43,3 +43,16 @@ let num =[12,23,34]
 // Object.freeze(num)
 num.push(90)
 console.log(num)
+
+
+
+// OBJECT REFERENCES
+const a={
+    name :"Ram"
+}
+
+const b={
+    name: "sham"
+}
+console.log(a,b)
+
