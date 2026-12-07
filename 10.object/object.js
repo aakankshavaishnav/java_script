@@ -227,19 +227,19 @@
 //     console.log(key + ":", student[key]);
 // }
 
-// Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
- studentInfo = {
-	name: "Alex",
-	age: 20,
-	course: "Computer Science",
-	grade: "A"
-};
-count =0
+// // Create a student object with at least four properties. Use a for...in loop to print only the values (not the keys) of all properties.
+//  studentInfo = {
+// 	name: "Alex",
+// 	age: 20,
+// 	course: "Computer Science",
+// 	grade: "A"
+// };
+// count =0
 
-for (let key in studentInfo) {
-    count++
+// for (let key in studentInfo) {
+//     count++
 	
-}console.log(count)
+// }console.log(count)
 // ****************************************
 // let pro = {
 //     name: "samsung",
@@ -453,12 +453,12 @@ for (let key in studentInfo) {
 
 //     }
 //     console.log(courseName.insturctor)
-const a={
-	name:"coco"
-}
-const b =Object.assign({},a)
-b.name="sham"
-console.log(a,b)
+// const a={
+// 	name:"coco"
+// }
+// const b =Object.assign({},a)
+// b.name="sham"
+// console.log(a,b)
 
 
 // const b={...a}
@@ -467,15 +467,15 @@ console.log(a,b)
 
 
 
-const arr1=["coco","lilly","totoro"]
-const arr2= arr1.slice(0,3)
-arr2[2]="gayu"
-console.log(arr1,arr2)
+// const arr1=["coco","lilly","totoro"]
+// const arr2= arr1.slice(0,3)
+// arr2[2]="gayu"
+// console.log(arr1,arr2)
 
-// // USING SPREAD OPERATOR
-const arr3 = [...arr1];
-arr3[0] = "ko";
-console.log(arr1);       // [10, 20, 30]
+// // // USING SPREAD OPERATOR
+// const arr3 = [...arr1];
+// arr3[0] = "ko";
+// console.log(arr1);       // [10, 20, 30]
 
 
 // jason format
@@ -505,28 +505,68 @@ console.log(arr1);       // [10, 20, 30]
 
 // const profile2=JSON.parse(JSON.stringify(profile1))
 
-let info={
-	username:"coco",
-	"first name":"coco",
-	"second name":"lilly",
-	address :{
-		city:"bilaspur",
-		state:"chhattisgarh"
-	},
-	authentication:{
-		date:68,
-		Note:78776
+// let info={
+// 	username:"coco",
+// 	"first name":"coco",
+// 	"second name":"lilly",
+// 	address :{
+// 		city:"bilaspur",
+// 		state:"chhattisgarh"
+// 	},
+// 	authentication:{
+// 		date:68,
+// 		Note:78776
 		
-	}
+// 	}
+// }
+// info.address.city="raipur"
+// console.log(info)
+// console.log(info.address.city)
+// delete info.address.state
+// console.log(info)
+
+
+// for (let key in info.address){
+// 	console.log(key,info.authentication)
+// }	
+
+
+// let institute={
+// 	name:"codingGita",
+// 	"dept":{
+// 		name:"cse",
+// 		student:[
+// 			{name:"rashi",age:23},	
+// 			{name:"lilly",age:45},
+// 			{name:"coco",age:67}	
+// 		]
+// 	}
+// }	
+// for (let i =0;i<institute.dept.student.length;i++){
+// 	console.log(institute.dept.student[i].name)
+// }	
+
+let info = [
+    { category: "fashion", total: 3000 },
+    { category: "fashion", total: 2000 },
+	{category:"electronics",total:7000}
+];
+
+let result = [];
+
+for (let i = 0; i < info.length; i++) {
+    let found = false;
+
+    for (let j = 0; j < result.length; j++) {
+        if (info[i].category === result[j].category) {
+            result[j].total += info[i].total;
+            found = true;
+        }
+    }
+
+    if (found === false) {
+        result.push(info[i]);
+    }
 }
-info.address.city="raipur"
-console.log(info)
-console.log(info.address.city)
-delete info.address.state
-console.log(info)
 
-
-for (let key in info.address){
-	console.log(key,info.authentication)
-}	
-
+console.log(result);
