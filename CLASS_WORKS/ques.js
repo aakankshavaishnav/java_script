@@ -84,3 +84,52 @@
 // console.log(!!"0", !!"", !!NaN, !![]);
 //  console.log(null || undefined && "x");
 
+
+// const sales= [
+//   { category: "Electronics", amount: 5000 },
+//   { category: "Fashion", amount: 2000 },
+//   { category: "Electronics", amount: 3000 },
+//   { category: "Fashion", amount: 4000 },
+//   { category: "Food", amount: 1000 }
+// ];
+
+// const result = sales.reduce((acc, { category, amount }) => {
+//   acc[category] = (acc[category] || 0) + amount;
+//   return acc;
+// }, {});
+
+// console.log(result);
+// { Electronics: 8000, Fashion: 6000, Food: 1000 }
+
+const sales = [
+    { category: "Electronics", amount: 5000 },
+    { category: "Fashion", amount: 2000 },
+    { category: "Electronics", amount: 3000 },
+    { category: "Fashion", amount: 4000 },
+    { category: "Food", amount: 1000 }
+];
+
+const totalCategory = sales.reduce((acc, { category, amount }) => {
+    acc[category] = (acc[category] ?? 0) + amount;
+    return acc;
+}, {});
+
+console.log(totalCategory); 
+
+
+// ===========
+const employees = [
+    { name: "Amit", department: "IT" },
+    { name: "Rahul", department: "HR" },
+    { name: "Priya", department: "IT" },
+    { name: "Neha", department: "Sales" },
+    { name: "Raj", department: "HR" },
+    { name: "Karan", department: "IT" },
+]
+
+const departmentCounts = employees.reduce((acc, emp) => {
+    acc[emp.department] = (acc[emp.department] || 0) + 1;
+    return acc;
+}, {});
+
+console.log(departmentCounts);
