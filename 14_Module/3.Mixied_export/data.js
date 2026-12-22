@@ -1,0 +1,8 @@
+export function sayHi(){
+    return "hi"
+}
+export let a = 10;
+export let b = 20;
+export default function sayThanks(){
+    return "thanks"
+}
