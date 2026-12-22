@@ -99,3 +99,52 @@ class child extends parent{
 }
 let c1 =new child ()
 c1.introduce()
+
+
+// 
+class parentt{
+    introduce(){
+        console.log("hi i am parent ")
+    }
+}
+class student extends parentt{
+    introduce(){
+        console.log("hi i am students ")
+    }
+}
+
+let c2=new student()
+c2.introduce
+
+
+// 5. Types of Inheritance in JavaScript
+class notification {
+    send (){
+        console.log("send notifiation")
+    }
+}
+class emailNotification extends notification{
+    send (){
+        console.log("email-notification")
+    }
+}
+new emailNotification().send()
+
+// second type =b 
+// multilevel
+class personn{
+    info(){
+        console.log("perosn-info")
+    }
+}
+class employees extends personn{
+    details(){
+        conaole.log("hi i am employee")
+    }
+}
+class manager extends employees{
+    introduce(){
+        conaole.log("hi i am employee")
+    }
+}
+new manager().info()
