@@ -60,3 +60,9 @@ let price=[23,56,67]
 price.forEach(price,indexedDB,arr =>{
         
 })
+
+
+let user={
+    name:"wrsfd676",
+    age:
+}
